@@ -1,0 +1,9 @@
+requests
+psutil
+PyJWT
+protobuf
+protobuf-decoder
+flask
+pytz
+aiohttp
+cfonts
